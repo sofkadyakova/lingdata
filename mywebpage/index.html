@@ -1,124 +1,102 @@
-<!doctype html>
-
-<!-- так в HTML обозначаются комментарии. Выше вы видите объявление типа документа (DOCTYPE), так браузер понимает, что код ниже нужно интерпретировать как html -->
-
-<html>
-
-<!-- зона заголовка html, тег <title> - строка, которую браузер отображает на вкладках над страницами, <meta> и <link> сообщают технические сведения для браузера, например, что файл имеет кодировку Юникод (utf-8) -->
-
-	<head>
-		<title>Личная страница Веры Кузнецовой</title>
-	 	<!-- Required meta tags -->
-	 	<meta charset="utf-8">
-	 	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-		<meta name="description" content="Личная страница и контакты">
-
-		<!-- Bootstrap Core CSS -->
-		<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" media="screen">
-<!-- Эта страница сделана с помощью bootstrap - популярной библиотеки для создания и настройки сайтов. Ниже вы увидите, что многие теги содержат атрибуты class - bootstrap содержит шаблоны, как такие элементы красиво оформить -->
-
-	</head>
-	
-<!-- body - главная, содержательная часть страницы. Контент на этой странице делится на меню (nav), "шапку" (header), "подвал" (footer) и все остальное (мы заключили остаток в тег section) -->	
-	<body>
-
-<!-- меню (navigation bar) -->
-
-		<nav id="mainNav" class="navbar navbar-default navbar-fixed-top navbar-custom">
-
-<!-- div - это контейнеры - коробочки с текстом и/или графикой, которые можно вкладывать друг в друга. Пристально смотреть на теги в этой части кода не нужно -->
-			<div class="container"> 
-				<div class="navbar-header"> 
-					<a href="https://ling.hse.ru/" class="navbar-brand">Школа лингвистики НИУ ВШЭ</a> 
-				</div> 
-				<nav class="collapse navbar-collapse" id="bs-navbar"> 
-					<ul class="nav navbar-nav navbar-right"> 
-						<li> <a href="https://lingvocodes.github.io/HSEinfo/ba-ling-2026/index.html">Страница курса</a> </li> 
-						<li> <a href="https://lingvocodes.github.io/HSEinfo/ba-ling-2026/baling_261.html">Страница группы</a> </li> 
-<!-- поправьте номер группы в URL, если нужно (от 1 до 4) -->
-					</ul>
-				</nav> 
-			</div>
-		</nav>
-
-<!-- начинается шапка. у тега header есть атрибут style, который задает цвет фона и отступы. поменяйте значения атрибутов и посмотрите, как изменится страница -->
-
-		<header style="background-color:plum; padding-top:70px; "> 
-			<div class="container"> 
-				<div class="row">
-					<div class="col-md-4">
-						<br><br>
-<!-- здесь и дальше нужно поменять весь содержательный текст, чтобы получилась ваша личная страница -->
-						<h1>Вера Кузнецова</h1>
-						<hr> <!-- это горизонтальная линия -->
-						<p><i>Человек, умеющий <b>создавать</i> HTML</b></p> 
-					</div>
-					<div class="col-md-4">
-<!-- img - тег для вставки изображений. Мы использовали атрибут style, чтобы задать размер изображения и ширину рамки-->
-<!-- Измените URL на URL вашей фотографии, а также настройте размер изображения -->
-<img src="myphoto.jpg" style="height:320px; margin:20px 20px 40px 20px; " >
-					</div>
-				</div>
-			</div>
-		</header>
-
-<!-- часть страницы, которая под шапкой -->
-		<section id="portfolio">
-			<div class="container">
-
-<!-- атрибут col-md-... говорит, что контент будет разделен на несколько столбцов, их ширина соотносится как 3 - 6 - 3 (Bootstrap использует воображаемую сетку из 12 равных по ширине колонок) -->
-				<div class="col-md-3">
-
-<!-- <article> не влияет на оформление, но помогает структурировать контент на осмысленые разделы -->
-					<article>
-						<h3>Место учебы</h3>
-						<p>Фундаментальная и прикладная лингвистика, НИУ ВШЭ, Москва</p>
-					</article>
-					<article>
-						<h3>Родной город</h3>
-						<p>Москва</p>
-					</article>
-					<article>
-						<h3>Школа</h3>
-<!-- когда будете менять текст, не используйте бюрократических слов типа ГБОУ СОШ, ну пожаалуйста -->
-						<p>СУНЦ НГУ</p>
-					</article>
-				</div>
-
-				<div class="col-md-6">
-					<article>
-						<h3>Тут можно написать</h3>
-						<p>Еще много много много много много много <br>
-						много <br>
-						много <br>
-						много <br>
-						много <br>
-						много <br>
-						много <br>
-						много <br>
-						всего о себе</p>
-					</article>
-				</div>
-
-				<div class="col-md-3">
-					<h3>Я в соцсетях</h3>
-<!-- тег <ul> - unordered list. Еще бывает тег <ol> -->
-					<ul>
-						<li>VK</li>
-						<li>Discord</li>
-						<li>Telegram</li>
-					</ul>
-				</div>
-			</div>
-		</section>
-
-<!-- это подвал. В этой части страницы обычно ставят копирайт (с помощью символа &copy;) и пишут об истории создания страницы. Поставьте свой копирайт -->
-		<footer class="bs-docs-footer"> 
-			<div class="container"> 
-				<p style="text-align:right; ">&copy; В. Кузнецова, 2026</p> 
-			</div>
-		</footer>
-	</body>
-
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="София Дьякова, студентка Школы лингвистики НИУ ВШЭ. О языках, живописи, животных и литературе.">
+  <title>София Дьякова | Личная страница</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fcf8f0;
+      --ink: #352c39;
+      --accent: #6c394a;
+      --line: #d9ccc4;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 17px/1.6 system-ui, sans-serif; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .15em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .wrap { width: min(92%, 62rem); margin-inline: auto; }
+    nav { border-bottom: 1px solid var(--line); }
+    nav .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .45rem 1.4rem; padding-block: .8rem; }
+    nav a { font-size: .93rem; }
+    nav ul, .links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; list-style: none; margin: 0; padding: 0; }
+    header { color: var(--paper); background: var(--ink); }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, 18rem); gap: clamp(1.5rem, 6vw, 5rem); align-items: center; padding-block: clamp(2rem, 5vw, 4rem); }
+    h1, h2 { font-family: "PT Serif", Georgia, serif; }
+    h1 { margin: 0; font-size: clamp(2.8rem, 6vw, 5.2rem); line-height: 1.05; font-weight: 500; }
+    header p { max-width: 36ch; margin: 1.2rem 0 0; font-size: 1.15rem; }
+    .portrait { display: block; width: 100%; height: auto; border: .4rem solid var(--paper); }
+    main { padding-block: clamp(2rem, 5vw, 4rem); }
+    .cards { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 2fr); gap: 2.5rem clamp(2rem, 6vw, 5rem); }
+    h2 { margin: 0 0 1rem; font-size: 1.75rem; line-height: 1.2; }
+    dl { margin: 0; }
+    dt { color: var(--accent); font-size: .9rem; font-weight: 650; }
+    dd { margin: .1rem 0 1rem; }
+    .interests { margin: 0; padding-left: 1.15rem; }
+    .interests li + li { margin-top: .85rem; }
+    .interests li::marker { color: var(--accent); }
+    .wide { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+    footer { border-top: 1px solid var(--line); padding-block: 1rem; font-size: .9rem; }
+    @media (max-width: 700px) {
+      .hero, .cards { grid-template-columns: 1fr; }
+      .portrait { max-width: 16rem; }
+      .cards { gap: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Навигация по страницам Школы лингвистики">
+    <div class="wrap">
+      <a href="https://ling.hse.ru/">Школа лингвистики НИУ ВШЭ</a>
+      <ul>
+        <li><a href="https://lingvocodes.github.io/HSEinfo/ba-ling-2026/index.html">Наш курс</a></li>
+        <li><a href="https://docs.google.com/spreadsheets/d/1v1BzHqpxJRfTsdPjn1N1II6uHLdxJ3Y64HsISVJvVpM/edit#gid=568076301">Группа 4 · Лингвистические данные</a></li>
+      </ul>
+    </div>
+  </nav>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <h1>София Дьякова</h1>
+        <p>Выбрала лингвистику по причине большого интереса к ней с самого детства :3</p>
+      </div>
+      <img class="portrait" src="myphoto.jpg" alt="Портрет Софии Дьяковой" width="640" height="640">
+    </div>
+  </header>
+  <main class="wrap cards">
+    <article>
+      <h2>Обо мне</h2>
+      <dl>
+        <dt>Образование</dt>
+        <dd>Фундаментальная и компьютерная лингвистика, НИУ ВШЭ, Москва</dd>
+        <dt>Родной город</dt>
+        <dd>г. Тула</dd>
+        <dt>Школа</dt>
+        <dd>МБОУ Лицей № 2 имени Б. А. Слободскова</dd>
+      </dl>
+    </article>
+    <article>
+      <h2>Что мне интересно</h2>
+      <ul class="interests">
+        <li>Мне нравится изучать языки, на данный момент я активно учу французский и английский, но за моей спиной есть немало опыта в корейском и монгольском языках!</li>
+        <li>Моим основным хобби является рисование. С самых малых лет я рисую, а с 11 лет пишу картины маслом. Мною освоены все виды красок, все стили рисования и жанры! Спасибо художке</li>
+        <li>Разбираюсь в животных, очень много знаю про собак и котиков, умею брать у них кровь, давать таблетки, обрабатывать швы и еще кучу-кучу всего! Понимаю всякие болезни у кошек и характерные заболевания для каждой породы собак, так что иногда могу определить болезнь просто по первичному осмотру животного без ветврача. Вот такой гиперфикс…</li>
+        <li>Со мной можно обсудить литературу с точки зрения литературоведа, а не простого обывателя</li>
+      </ul>
+    </article>
+    <article class="wide">
+      <h2>Полезные ресурсы</h2>
+      <ul class="links">
+        <li><a href="https://vk.ru/sdksdko">ВКонтакте</a></li>
+        <li><a href="https://t.me/sdksdko">Telegram</a></li>
+      </ul>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">&copy; София Дьякова, 2026</div>
+  </footer>
+</body>
 </html>
